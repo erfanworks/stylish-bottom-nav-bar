@@ -10,14 +10,14 @@
 
 ## Overview
 
-A small Flutter UI demo showcasing a custom animated bottom navigation bar — smooth indicator movement, clean icon states, and a polished look that drops into real apps with minimal wiring.
+I made this small Flutter UI demo to show a custom animated bottom navigation bar. The indicator moves smoothly. The icon states stay clean. The look is polished. It drops into real apps with minimal wiring.
 
 ## Highlights
 
-- **Animated selection indicator** — fluid transitions between tabs
-- **Custom widget** — built from Flutter primitives, no third-party nav package
-- **Drop-in friendly** — simple API: pass items and an `onTap` callback
-- **Themeable** — colors and sizing adapt to your app's design
+- **Animated selection indicator** - fluid transitions between tabs
+- **Custom widget** - built from Flutter primitives, no third-party nav package
+- **Drop-in friendly** - simple API: pass items and an `onTap` callback
+- **Themeable** - colors and sizing adapt to your app's design
 
 ## Project Structure
 
@@ -38,9 +38,9 @@ flutter run
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+This project is licensed under the MIT License - see [LICENSE](LICENSE) for details.
 
 ## Developer
 
-Built by [Md. Erfan Hasnat](https://github.com/erfanworks) — Flutter Developer | iOS & Android Apps | Full-Cycle Product Dev.
+I'm [Md. Erfan Hasnat](https://github.com/erfanworks), a Flutter developer in Dhaka, Bangladesh. I build iOS and Android apps.
 Portfolio: https://shawon-flutter.vercel.app
